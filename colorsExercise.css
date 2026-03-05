@@ -1,0 +1,49 @@
+.bar {
+    width: 80%;
+    padding: 8px 15px;
+    font-family: "Times New Roman", serif;
+    font-weight: bold;
+    font-size: 1.5rem;
+    box-sizing: border-box; 
+}
+
+
+.red    { background-color: red; color: darkblue; }
+
+.orange { background-color: orange; color: chartreuse; }
+
+.yellow { background-color: yellow; color: #333; }
+
+.green  { background-color: green; color: maroon; }
+
+.blue   { background-color: blue; color: deepskyblue; }
+
+.indigo { background-color: indigo; color: #999; }
+
+.violet { background-color: violet; color: white; }
+
+
+ol {
+    margin-top: 20px;
+    list-style-position: inside; 
+    padding: 0;
+}
+
+li {
+    font-family: serif;
+    font-size: 1.2rem;
+    padding: 5px 10px;
+    margin-bottom: 5px;
+}
+
+.box-border {
+    border: 3px solid green;
+}
+
+.pink-text {
+    color: hotpink;
+}
+
+.filled {
+    background-color: #FFDAB9; 
+}
